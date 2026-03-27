@@ -1,0 +1,71 @@
+User Registration & Login
+As a new user, I want to register using email/phone so that I can place orders.
+As a returning user, I want to log in securely so that I can access my account quickly.
+2. Browse Restaurants
+As a user, I want to view nearby restaurants so that I can choose where to order from.
+As a user, I want to filter restaurants by cuisine, rating, or price.
+3. View Menu
+As a user, I want to see a restaurant’s menu with prices and images so that I can decide what to order.
+4. Add to Cart
+As a user, I want to add/remove items from my cart so that I can manage my order.
+5. Place Order
+As a user, I want to place an order with delivery address so that I can receive food at my location.
+6. Payment
+As a user, I want to pay using UPI, card, or cash so that I can complete my purchase.
+7. Order Tracking
+As a user, I want to track my order in real-time so that I know when it will arrive.
+8. Order History
+As a user, I want to view past orders so that I can reorder easily.
+9. Ratings & Reviews
+As a user, I want to rate and review food so that I can share my experience.
+🧪 Test Cases
+✅ 1. Registration
+Test Case ID	Scenario	Steps	Expected Result
+TC_01	Valid registration	Enter valid name, email, phone, password	User registered successfully
+TC_02	Invalid email	Enter invalid email format	Error message displayed
+TC_03	Empty fields	Submit without filling details	Validation errors shown
+✅ 2. Login
+Test Case ID	Scenario	Steps	Expected Result
+TC_04	Valid login	Enter correct credentials	Login successful
+TC_05	Wrong password	Enter incorrect password	Error message shown
+TC_06	Forgot password	Click reset password	Reset link sent
+✅ 3. Browse Restaurants
+Test Case ID	Scenario	Steps	Expected Result
+TC_07	View restaurants	Open homepage	List of restaurants displayed
+TC_08	Apply filters	Select cuisine filter	Filtered results shown
+TC_09	No results	Apply rare filter	"No restaurants found" message
+✅ 4. Cart Management
+Test Case ID	Scenario	Steps	Expected Result
+TC_10	Add item	Click "Add to Cart"	Item added
+TC_11	Remove item	Remove item	Item removed
+TC_12	Update quantity	Increase/decrease quantity	Cart updates correctly
+✅ 5. Place Order
+Test Case ID	Scenario	Steps	Expected Result
+TC_13	Place valid order	Add items → checkout	Order placed successfully
+TC_14	Empty cart	Try checkout	Error message shown
+TC_15	Invalid address	Enter wrong address	Validation error
+✅ 6. Payment
+Test Case ID	Scenario	Steps	Expected Result
+TC_16	Successful payment	Pay via UPI/card	Payment success
+TC_17	Payment failure	Cancel payment	Order not placed
+TC_18	COD option	Select cash on delivery	Order confirmed
+✅ 7. Order Tracking
+Test Case ID	Scenario	Steps	Expected Result
+TC_19	Track order	Open order tracking	Live status displayed
+TC_20	Delivery update	Order delivered	Status updated to delivered
+✅ 8. Reviews
+Test Case ID	Scenario	Steps	Expected Result
+TC_21	Submit review	Add rating/comment	Review submitted
+TC_22	Empty review	Submit blank	Error message
+💡 Bonus: Edge Cases
+Network failure during payment
+App crash during checkout
+Duplicate order submission
+Invalid coupon codes
+Restaurant closed after adding to cart
+
+If you want, I can also:
+
+Convert this into BDD (Gherkin format)
+Provide API test cases
+Or create a real-time project test plan document 🚀
